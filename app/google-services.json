@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "776502157834",
+    "project_id": "chatapp-7f5cb",
+    "storage_bucket": "chatapp-7f5cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:776502157834:android:063f895b997f376d96f5f3",
+        "android_client_info": {
+          "package_name": "com.example.geochat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgTMfLs7UTtkWthA72oc54nAUCGvTVOp0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
